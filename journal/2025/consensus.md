@@ -9,7 +9,7 @@
 | Treasury's stake address   | [`stake17xd74ehu0l4d5mx0sfz4fd0r5jvw4v2jqkkfyjxrlwvnkhccrqj9l`][]                                       |
 | Treasury's address         | [`addr1xxd74ehu0l4d5mx0...v87ue8d0sn774ak`][]<br/>[`consensus@amaru`](https://pool.pm/$consensus@amaru) |
 | Initial allocation         | ₳300,000                                                                                                |
-| Current balance            | ₳50.81 <br/> $93,259                                                                                    |
+| Current balance            | ₳50.81 <br/> $0                                                                                    |
 
 ## Delivered Milestones
 
@@ -138,6 +138,61 @@
 
 ## Transactions
 
+| ID           | [`bc615a110d023725a3bd780878250241e0dc7a931e3b03ce454e09911726fbb5`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                    -10,958.826959 USDM |
+| Agreement?   |                        [Phase 2 Validations][con74_phase2_validations] |
+| References   | [CON-74: Phase 2 Validations](https://ipfs.io/ipfs/QmPtL7tMryx3VxcznmZxXg9xQxxEirCSXtxttZDSbWDq1k) |
+
+Disbursement of $10,958.83 (via Crypto Accounting Group) completing the payment of invoice CON-74 for _Phase 2 Validations_: finalize phase 2 validations and their integration into Amaru. The consensus treasury covers the shortfall of the ledger treasury, which paid the first $5,041.17 ([`fe6c8c5aa3`](https://explorer.cardano.org/tx/fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03)). This payment exhausts the consensus treasury's USDM balance.
+
+---
+
+| ID           | [`6fc66aef008c248682392a9d8bfa113c1557bc98eac190a559b140759ddc7060`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                    -32,002.745705 USDM |
+| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| References   | [CON-76: Amaru Doctor M2+M4](https://ipfs.io/ipfs/QmSX69Jzwek18DWC3S1DTZpQTBgUsDuKHhoKcF6MoZztxN) |
+
+Disbursement of $32,002.75 (via Crypto Accounting Group) as a partial payment of invoice CON-76 for _Amaru Doctor_ Milestones 2 (storage traits optimization) and 4 (distributed tracing metrics and final storage optimizations). $957.25 remain outstanding, to be paid when funds are available.
+
+---
+
+| ID           | [`179aff5957627eea3777e2cf62f88868691a6cd9fa5e55243f7e5d0189c9cdb6`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                     -2,297.356044 USDM |
+| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| References   | [CON-55: Amaru Doctor M3](https://ipfs.io/ipfs/QmSBhpHUxLGkYF7WGYNvFzKsfEi4CYnizPffg1gnoHPZWY) |
+
+Disbursement of $2,297.36 (via Crypto Accounting Group) completing the payment of invoice CON-55 for _Amaru Doctor_ Milestone 3 (demo for the Cardano Summit and continued optimization). The consensus treasury covers the shortfall of the mercenaries treasury, which paid the first $14,182.64 ([`2d754e4d72`](https://explorer.cardano.org/tx/2d754e4d7244fae4dddef98f7516f8afdd8797baaf56186a1e2c7a0cd5c77c14)).
+
+---
+
+| ID           | [`e97c7e9dfd6477f3415d4aca2c18d7022271edd0768233611b9ecc15cdfcfea8`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -16,000 USDM |
+| Agreement?   | [Plutus Virtual Machine development][agreement_plutus_virtual_machine] |
+| References   | [Plutus Virtual Machine - Invoice Milestone 4](https://ipfs.io/ipfs/bafkreiekwgvkmb3a74kl6i243jomzdg2le7gvrvoz7hsmysszfu7omerri) |
+
+Disbursement of 16,000 USDM from the consensus treasury in payment of invoice CON-73 from Sundae Labs (via Crypto Accounting Group), for the completion of Milestone 4 as per the Remunerated Contributor Agreement for _Plutus Virtual Machine Development_.
+
+---
+
+| ID           | [`84106fd48fdbbd48c9059638405fa95ac9163b6a48733904ebb7af201991d37c`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -16,000 USDM |
+| Agreement?   |                   [AMC-Sundae Agreement 2025-10-01][Sundae_2025_10_01] |
+| References   | [Milestone 3 Invoice (redacted)](https://ipfs.io/ipfs/QmPp4VjU1MQUwX3sSSiAPJXpb6gEyfCDyVdX8xZdg5g3EX) |
+
+Disbursement of $16,000.00 (via Crypto Accounting Group) in payment of the invoice for _Milestone 3_ (research & development). Note: the on-chain description refers to invoice CON-58, the same number as the _Milestone 2_ payment ([`699c95943b`](https://explorer.cardano.org/tx/699c95943b99f787f67024e482b0c30ba26d8e07bc2b414f0460d91fa30a5fe9)), but the attached invoice is the Milestone 3 one.
+
+---
+
 | ID           | [`699c95943b99f787f67024e482b0c30ba26d8e07bc2b414f0460d91fa30a5fe9`][] |
 |:-------------|-----------------------------------------------------------------------:|
 | Type         |                                                             `disburse` |
@@ -261,6 +316,16 @@ Canary transaction disbursing into 1 swap for at least 70USDM.
 
 ---
 
+| ID           | [`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                                    N/A |
+| Delta amount |                                       +1 consensus@amaru, +1.30593 ADA |
+| Agreement?   |                                                                    N/A |
+
+Minting a sub-handle NFT to facilitate tracking of the consensus treasury by external parties.
+
+---
+
 | ID           | [`acf08b7611ce385b9c776ad783b9d31666fa8f04a9f631d161537d52da6c7b62`][] |
 |:-------------|-----------------------------------------------------------------------:|
 | Type         |                                                             initialize |
@@ -329,3 +394,12 @@ Publishing the initial registry datum identifying the treasury script. This is n
 [`4dc81d95b2327ed47de07d94ea157dfc8c62daae5860557304fddd5826ad9388`]: https://explorer.cardano.org/tx/4dc81d95b2327ed47de07d94ea157dfc8c62daae5860557304fddd5826ad9388
 [`9bdd86ac951af6aae0bcf12afc7d84149f991b31daaed6d2d95239a6c37023a5`]: https://explorer.cardano.org/tx/9bdd86ac951af6aae0bcf12afc7d84149f991b31daaed6d2d95239a6c37023a5
 [`699c95943b99f787f67024e482b0c30ba26d8e07bc2b414f0460d91fa30a5fe9`]: https://explorer.cardano.org/tx/699c95943b99f787f67024e482b0c30ba26d8e07bc2b414f0460d91fa30a5fe9
+[`84106fd48fdbbd48c9059638405fa95ac9163b6a48733904ebb7af201991d37c`]: https://explorer.cardano.org/tx/84106fd48fdbbd48c9059638405fa95ac9163b6a48733904ebb7af201991d37c
+[`e97c7e9dfd6477f3415d4aca2c18d7022271edd0768233611b9ecc15cdfcfea8`]: https://explorer.cardano.org/tx/e97c7e9dfd6477f3415d4aca2c18d7022271edd0768233611b9ecc15cdfcfea8
+[`179aff5957627eea3777e2cf62f88868691a6cd9fa5e55243f7e5d0189c9cdb6`]: https://explorer.cardano.org/tx/179aff5957627eea3777e2cf62f88868691a6cd9fa5e55243f7e5d0189c9cdb6
+[`6fc66aef008c248682392a9d8bfa113c1557bc98eac190a559b140759ddc7060`]: https://explorer.cardano.org/tx/6fc66aef008c248682392a9d8bfa113c1557bc98eac190a559b140759ddc7060
+[`bc615a110d023725a3bd780878250241e0dc7a931e3b03ce454e09911726fbb5`]: https://explorer.cardano.org/tx/bc615a110d023725a3bd780878250241e0dc7a931e3b03ce454e09911726fbb5
+[`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`]: https://explorer.cardano.org/tx/4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f
+[agreement_plutus_virtual_machine]: https://ipfs.io/ipfs/bafybeigqfdrxwc4msfct5xnlswwvp4voxq27z7wt57pbwpbovih45pacyi
+[AmaruDoctor_2025_09_12]: https://ipfs.io/ipfs/QmQyaSb1hfyzEgSkNuDeNudiXn8uMSMbgTNUMkWEc4eMVc
+[con74_phase2_validations]: https://ipfs.io/ipfs/QmNxBJhHhZd74xXjhu125gNoSh9SmaareNo8AEtgrYJo66

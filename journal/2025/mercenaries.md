@@ -9,7 +9,7 @@
 | Treasury's stake address | [`stake17xrh74lqhhxgzelfsn0wq5kcm4e5dmluprlcpg5mq30p5yqhgk7k8`][]                                            |
 | Treasury's address       | [`addr1xxrh74lqhhxgzelf...3fkpz7rggqpymr9r`][]<br/>[`mercenaries@amaru`](https://pool.pm/$mercenaries@amaru) |
 | Initial allocation       | ₳500,000                                                                                                     |
-| Current balance          | ₳47.65 <br/> $47,761                                                                                         |
+| Current balance          | ₳47.65 <br/> $0                                                                                         |
 
 ## Delivered Milestones
 
@@ -43,6 +43,28 @@
 ## Transactions
 
 
+| ID           | [`2d754e4d7244fae4dddef98f7516f8afdd8797baaf56186a1e2c7a0cd5c77c14`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                    -14,182.643956 USDM |
+| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| References   | [CON-55: Amaru Doctor M3](https://ipfs.io/ipfs/QmSBhpHUxLGkYF7WGYNvFzKsfEi4CYnizPffg1gnoHPZWY) |
+
+Disbursement of $14,182.64 (via Crypto Accounting Group) as a partial payment of invoice CON-55 for _Amaru Doctor_ Milestone 3 (demo for the Cardano Summit and continued optimization). This payment exhausts the mercenaries treasury's USDM balance; the rest of CON-55 ($2,297.36) is paid from the consensus treasury ([`179aff5957`](https://explorer.cardano.org/tx/179aff5957627eea3777e2cf62f88868691a6cd9fa5e55243f7e5d0189c9cdb6)).
+
+---
+
+| ID           | [`082d44d69c3347dceceaad727889a1cb6f5c4dee5ea7026a8ebc38cd302b30b9`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -33,578 USDM |
+| Agreement?   |                            [Mercenary Scope Agreement][MercenaryScope] |
+| References   | [CON-44: Mercenary Hourly 6-2025 - 11-2025](https://ipfs.io/ipfs/QmYjt7mT5XrTPmgbNx7UVBXx916ThpUZGNMikceAGNsYLn) |
+
+Disbursement of $33,578 (via Crypto Accounting Group) in payment of invoice CON-44: hourly mercenary work from June to November 2025 (Raspberry Pi and miscellaneous).
+
+---
+
 | ID             | [`c05d3cffea09c5f4b2f8613ff8524c1c3c7aab82b88e57965c86dc0f34d8f2ed`][] |
 | :------------- | -----------------------------------------------------:                 |
 | Type           | `sweep`                                                                |
@@ -53,6 +75,28 @@ Sweeping of the ADA leftovers from 2025, back into Cardano's treasury.
 
 ---
 
+
+| ID           | [`ee305cabe5526789a165983c415354ca82584ebdacdf9b0974f53d1a24fbaa9a`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -16,000 USDM |
+| Agreement?   |   [Haskell/Pallas CBOR Agreement 2025-10-20][HaskellPallas_2025_10_20] |
+| References   | [Milestone 1 Invoice (redacted)](https://ipfs.io/ipfs/QmZ1gmXGesosFiwDTF597Qgc5o2QSZGAW5TsHqCnHUZUoH) |
+
+Disbursement of 16,000 USDM from the mercenaries treasury in payment of invoice CON-35 from Sundae Labs (via Crypto Accounting Group), for Milestone 1: analysis of the gaps between the Haskell & Pallas CBOR codecs.
+
+---
+
+| ID           | [`a0382ad254a71c5b38d3accc669104c48742e953fd79306f8068f279aa0d4feb`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -16,480 USDM |
+| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| References   | [Milestone 1 Invoice (redacted)](https://ipfs.io/ipfs/QmZyqiVXY7oHNx5gJPdj7DBmzde3Vrapg8QouzSP2tidbE) |
+
+Disbursement of 16,480 USDM from the mercenaries treasury in payment of invoice CON-39 from Sundae Labs (via Crypto Accounting Group), for the completion of _Amaru Doctor_ Milestone 1: node diversity workshop environment and storage traits.
+
+---
 
 | ID           | [`197b673435395a88fb8287cb5ac8ab23b2ea9721d63411208efd029f11aea93e + 18 others`][] |
 | :----------- | ---------------------------------------------------------------------: |
@@ -71,6 +115,16 @@ Execution of the previous 20 swaps, across multiple transactions at an average r
 | Agreement?   |                                                                    N/A |
 
 Disbursing funds into 20 separate swaps, each of 5k ADA for at least 4k USDM. This split minimizes slippage, while securing 32% of the budget in a stable fiat backed stablecoin.
+
+---
+
+| ID           | [`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                                    N/A |
+| Delta amount |                                     +1 mercenaries@amaru, +1.32317 ADA |
+| Agreement?   |                                                                    N/A |
+
+Minting a sub-handle NFT to facilitate tracking of the mercenaries treasury by external parties.
 
 ---
 
@@ -132,3 +186,9 @@ Publishing the initial registry datum identifying the treasury script. This is n
 [`c05d3cffea09c5f4b2f8613ff8524c1c3c7aab82b88e57965c86dc0f34d8f2ed`]: https://explorer.cardano.org/tx/c05d3cffea09c5f4b2f8613ff8524c1c3c7aab82b88e57965c86dc0f34d8f2ed
 [AmaruDoctor_2025_09_12]: https://ipfs.io/ipfs/QmQyaSb1hfyzEgSkNuDeNudiXn8uMSMbgTNUMkWEc4eMVc
 [HaskellPallas_2025_10_20]: https://ipfs.io/ipfs/Qme5Nob2xDR5MVZqypNcMa9RfQBDp1UYQ1YGJREKXhRwhy
+[`a0382ad254a71c5b38d3accc669104c48742e953fd79306f8068f279aa0d4feb`]: https://explorer.cardano.org/tx/a0382ad254a71c5b38d3accc669104c48742e953fd79306f8068f279aa0d4feb
+[`ee305cabe5526789a165983c415354ca82584ebdacdf9b0974f53d1a24fbaa9a`]: https://explorer.cardano.org/tx/ee305cabe5526789a165983c415354ca82584ebdacdf9b0974f53d1a24fbaa9a
+[`082d44d69c3347dceceaad727889a1cb6f5c4dee5ea7026a8ebc38cd302b30b9`]: https://explorer.cardano.org/tx/082d44d69c3347dceceaad727889a1cb6f5c4dee5ea7026a8ebc38cd302b30b9
+[`2d754e4d7244fae4dddef98f7516f8afdd8797baaf56186a1e2c7a0cd5c77c14`]: https://explorer.cardano.org/tx/2d754e4d7244fae4dddef98f7516f8afdd8797baaf56186a1e2c7a0cd5c77c14
+[`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`]: https://explorer.cardano.org/tx/4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f
+[MercenaryScope]: https://ipfs.io/ipfs/QmP3nUiRGvyBWmzkoYHGsJiHQEXkMKrHypx199ts8gQBQd

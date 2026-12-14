@@ -9,7 +9,7 @@
 | Treasury's stake address | [`stake17xnev6rc25xwz8kg4qae8lq6dcg964z00py5gqgxd387pncv8fq8g`][]                                  |
 | Treasury's address       | [`addr1xxnev6rc25xwz8kg...qsvmz0ur8sjjwfw8`][]<br/>[`ledger@amaru`](https://pool.pm/$ledger@amaru) |
 | Initial allocation       | ₳300,000                                                                                           |
-| Current balance          | ₳7,99<br/>$5,041                                                                                   |
+| Current balance          | ₳7.99<br/>$0                                                                                   |
 
 ## Delivered Milestones
 
@@ -58,6 +58,17 @@
 
 ## Transactions
 
+| ID           | [`fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                     -5,041.173041 USDM |
+| Agreement?   |                        [Phase 2 Validations][con74_phase2_validations] |
+| References   | [CON-74: Phase 2 Validations](https://ipfs.io/ipfs/QmPtL7tMryx3VxcznmZxXg9xQxxEirCSXtxttZDSbWDq1k) |
+
+Disbursement of $5,041.17 (via Crypto Accounting Group) as a partial payment of invoice CON-74 for _Phase 2 Validations_: finalize phase 2 validations and their integration into Amaru. This payment exhausts the ledger treasury's USDM balance; the rest of CON-74 ($10,958.83) is paid from the consensus treasury ([`bc615a110d`](https://explorer.cardano.org/tx/bc615a110d023725a3bd780878250241e0dc7a931e3b03ce454e09911726fbb5)).
+
+---
+
 | ID             | [`e54fdd5ad3cf91a7d34da2b9c795a1a841b9c727c44935bdc83af349e5ca080d`][] |
 | :------------- | -----------------------------------------------------:                 |
 | Type           | `sweep`                                                                |
@@ -65,6 +76,17 @@
 | Agreement?     | N/A                                                                    |
 
 Sweeping of the ADA leftovers from 2025, back into Cardano's treasury.
+
+---
+
+| ID           | [`3d633d06e9e4fcc3633cce720dbd71af0df3b61902c05ceda2bd9614c57ef26a`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                             `disburse` |
+| Delta amount |                                                           -32,000 USDM |
+| Agreement?   |         [Phase 2 Validation Development][agreement_phase2_validations] |
+| References   | [Milestone 2 - v3 script context; Milestone 3 - v1 & v2 script contexts](https://ipfs.io/ipfs/bafkreifioneyztyzzceq222bdph5pwbrvpxubfysft65m5s23rivpnqaea) |
+
+Disbursement of 2x16,000 USDM from the ledger treasury in payment of invoice CON-54 from Sundae Labs (paid via Crypto Accounting Group), for the completion of Milestones 2 & 3 as per the Remunerated Contributor Agreement for _Phase 2 Validations_.
 
 ---
 
@@ -253,3 +275,6 @@ Publishing the initial registry datum identifying the treasury script. This is n
 [`b01713e2c24c7944d0d9e8144c71099c31749e7a49c0187e8b9f7a28ec37737f`]: https://explorer.cardano.org/tx/b01713e2c24c7944d0d9e8144c71099c31749e7a49c0187e8b9f7a28ec37737f
 [`e6dcc7015abe409540f190d93ebfed51e2ede9015ebd164dfd57daa5a5d84991`]: https://explorer.cardano.org/tx/e6dcc7015abe409540f190d93ebfed51e2ede9015ebd164dfd57daa5a5d84991
 [`e54fdd5ad3cf91a7d34da2b9c795a1a841b9c727c44935bdc83af349e5ca080d`]: https://explorer.cardano.org/tx/e54fdd5ad3cf91a7d34da2b9c795a1a841b9c727c44935bdc83af349e5ca080d
+[`3d633d06e9e4fcc3633cce720dbd71af0df3b61902c05ceda2bd9614c57ef26a`]: https://explorer.cardano.org/tx/3d633d06e9e4fcc3633cce720dbd71af0df3b61902c05ceda2bd9614c57ef26a
+[`fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03`]: https://explorer.cardano.org/tx/fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03
+[con74_phase2_validations]: https://ipfs.io/ipfs/QmNxBJhHhZd74xXjhu125gNoSh9SmaareNo8AEtgrYJo66

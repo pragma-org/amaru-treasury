@@ -9,7 +9,7 @@
 | Treasury's stake address   | [`stake17xd74ehu0l4d5mx0sfz4fd0r5jvw4v2jqkkfyjxrlwvnkhccrqj9l`][]                                       |
 | Treasury's address         | [`addr1xxd74ehu0l4d5mx0...v87ue8d0sn774ak`][]<br/>[`consensus@amaru`](https://pool.pm/$consensus@amaru) |
 | Initial allocation         | ₳300,000                                                                                                |
-| Current balance            | ₳50.81 <br/> $0                                                                                    |
+| Current balance            | ₳50.81 <br/> $0                                                                                         |
 
 ## Delivered Milestones
 
@@ -142,10 +142,10 @@
 | :----------- | ---------------------------------------------------------------------: |
 | Type         |                                                             `disburse` |
 | Delta amount |                                                    -10,958.826959 USDM |
-| Agreement?   |                        [Phase 2 Validations][con74_phase2_validations] |
+| Agreement?   |         [Phase 2 Validation Development][agreement_phase2_validations] |
 | References   | [CON-74: Phase 2 Validations](https://ipfs.io/ipfs/QmPtL7tMryx3VxcznmZxXg9xQxxEirCSXtxttZDSbWDq1k) |
 
-Disbursement of $10,958.83 (via Crypto Accounting Group) completing the payment of invoice CON-74 for _Phase 2 Validations_: finalize phase 2 validations and their integration into Amaru. The consensus treasury covers the shortfall of the ledger treasury, which paid the first $5,041.17 ([`fe6c8c5aa3`](https://explorer.cardano.org/tx/fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03)). This payment exhausts the consensus treasury's USDM balance.
+Disbursement of $10,958.83 (via Crypto Accounting Group) completing the payment of invoice CON-74 for _Phase 2 Validations_ Milestone 4: finalize phase 2 validations and their integration into Amaru. The consensus treasury covers the shortfall of the ledger treasury, which paid the first $5,041.17 ([`fe6c8c5aa3`](https://explorer.cardano.org/tx/fe6c8c5aa3c35084e1b1d393eb8225c0f26ef87d31c82763c1665cf46b181e03)). This payment exhausts the consensus treasury's USDM balance.
 
 ---
 
@@ -153,7 +153,7 @@ Disbursement of $10,958.83 (via Crypto Accounting Group) completing the payment 
 | :----------- | ---------------------------------------------------------------------: |
 | Type         |                                                             `disburse` |
 | Delta amount |                                                    -32,002.745705 USDM |
-| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| Agreement?   |                                 [Amaru Doctor][AmaruDoctor_2025_09_12] |
 | References   | [CON-76: Amaru Doctor M2+M4](https://ipfs.io/ipfs/QmSX69Jzwek18DWC3S1DTZpQTBgUsDuKHhoKcF6MoZztxN) |
 
 Disbursement of $32,002.75 (via Crypto Accounting Group) as a partial payment of invoice CON-76 for _Amaru Doctor_ Milestones 2 (storage traits optimization) and 4 (distributed tracing metrics and final storage optimizations). $957.25 remain outstanding, to be paid when funds are available.
@@ -164,7 +164,7 @@ Disbursement of $32,002.75 (via Crypto Accounting Group) as a partial payment of
 | :----------- | ---------------------------------------------------------------------: |
 | Type         |                                                             `disburse` |
 | Delta amount |                                                     -2,297.356044 USDM |
-| Agreement?   |            [Amaru Doctor Agreement 2025-09-12][AmaruDoctor_2025_09_12] |
+| Agreement?   |                                 [Amaru Doctor][AmaruDoctor_2025_09_12] |
 | References   | [CON-55: Amaru Doctor M3](https://ipfs.io/ipfs/QmSBhpHUxLGkYF7WGYNvFzKsfEi4CYnizPffg1gnoHPZWY) |
 
 Disbursement of $2,297.36 (via Crypto Accounting Group) completing the payment of invoice CON-55 for _Amaru Doctor_ Milestone 3 (demo for the Cardano Summit and continued optimization). The consensus treasury covers the shortfall of the mercenaries treasury, which paid the first $14,182.64 ([`2d754e4d72`](https://explorer.cardano.org/tx/2d754e4d7244fae4dddef98f7516f8afdd8797baaf56186a1e2c7a0cd5c77c14)).
@@ -178,7 +178,7 @@ Disbursement of $2,297.36 (via Crypto Accounting Group) completing the payment o
 | Agreement?   | [Plutus Virtual Machine development][agreement_plutus_virtual_machine] |
 | References   | [Plutus Virtual Machine - Invoice Milestone 4](https://ipfs.io/ipfs/bafkreiekwgvkmb3a74kl6i243jomzdg2le7gvrvoz7hsmysszfu7omerri) |
 
-Disbursement of 16,000 USDM from the consensus treasury in payment of invoice CON-73 from Sundae Labs (via Crypto Accounting Group), for the completion of Milestone 4 as per the Remunerated Contributor Agreement for _Plutus Virtual Machine Development_.
+Disbursement of 16,000 USDM from the consensus treasury in payment of invoice CON-73 from Sundae Labs (via Crypto Accounting Group), for the completion of Milestone 4 as per the Remunerated Contributor Agreement for _Plutus Virtual Machine Development_. This invoice belongs to the ledger scope; the consensus treasury covers it because the ledger treasury could not.
 
 ---
 
@@ -189,7 +189,7 @@ Disbursement of 16,000 USDM from the consensus treasury in payment of invoice CO
 | Agreement?   |                   [AMC-Sundae Agreement 2025-10-01][Sundae_2025_10_01] |
 | References   | [Milestone 3 Invoice (redacted)](https://ipfs.io/ipfs/QmPp4VjU1MQUwX3sSSiAPJXpb6gEyfCDyVdX8xZdg5g3EX) |
 
-Disbursement of $16,000.00 (via Crypto Accounting Group) in payment of the invoice for _Milestone 3_ (research & development). Note: the on-chain description refers to invoice CON-58, the same number as the _Milestone 2_ payment ([`699c95943b`](https://explorer.cardano.org/tx/699c95943b99f787f67024e482b0c30ba26d8e07bc2b414f0460d91fa30a5fe9)), but the attached invoice is the Milestone 3 one.
+Disbursement of $16,000.00 (via Crypto Accounting Group) in payment of the invoice for _Milestone 3_ (research & development). Note: the on-chain description refers to invoice CON-58, the correct description should refer to invoice CON-75.
 
 ---
 
@@ -257,11 +257,11 @@ Disbursement of $16,000.00 in payment of invoice for completion of [Milestone 2]
 | ID           | [`79dd616f50dae7cc94ca633912bc96e8ea6de7d205d3e232ec494368c9bd453f`][] |
 |:-------------|-----------------------------------------------------------------------:|
 | Type         |                                                             `disburse` |
-| Delta amount |                                                       - 15,590.00 USDM |
+| Delta amount |                                                       - 15,990.00 USDM |
 | Agreement?   |             [AMC-Pankzsoft Agreement 2025-09-14][Pankzsoft_2025_09_14] |
 |              |                                                                        |
 
-Disbursement of $15,590.00 in payment of invoice for completion of [Milestone 1](#milestone-1)
+Disbursement of $15,990.00 in payment of invoice for completion of [Milestone 1](#milestone-1)
 
 ---
 
@@ -276,13 +276,15 @@ Canary transaction to test disbursement in USDM process.
 
 ---
 
-| ID           | [`429c5291c16430383e83d6057f2e4a40fbe152ee702e042ce728ef1cd24bb358 + others`][] |
-|:-------------|--------------------------------------------------------------------------------:|
-| Type         |                                                                             N/A |
-| Delta amount |                                                 + ₳47.507211, + 141,258.93 USDM |
-| Agreement?   |                                                                             N/A |
+| ID           | [`429c5291c16430383e83d6057f2e4a40fbe152ee702e042ce728ef1cd24bb358`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                                    N/A |
+| Delta amount |                                    + ₳47.507211, + 141,185.419407 USDM |
+| Agreement?   |                                                                    N/A |
 
-Execution of the previous 20 swaps, across multiple transactions at an average rate of 0.7062 USDM per ADA.
+Execution of the previous 20 swaps, across 17 transactions at an average rate of 0.7059 USDM per ADA.
+
+_Transactions:_ [`429c5291c1`](https://explorer.cardano.org/tx/429c5291c16430383e83d6057f2e4a40fbe152ee702e042ce728ef1cd24bb358), [`26eaeecaa0`](https://explorer.cardano.org/tx/26eaeecaa0b2481bbd838a77b72ac62e9e869594c300efe2430922796bc21d31), [`88be430337`](https://explorer.cardano.org/tx/88be43033738d635a00b267ac2e2a04331b56dfdb8efe850a55a9c548bf11fbe), [`e611334645`](https://explorer.cardano.org/tx/e611334645fbb3e7e8fc7421a294891637b74ebb5de9feac898b8cce5940e35d), [`7ba8bcfec0`](https://explorer.cardano.org/tx/7ba8bcfec0083c697910c86f2552d54496f486da14aae9d00c24836c0af86826), [`d5ef2e5e2b`](https://explorer.cardano.org/tx/d5ef2e5e2b30d9f023df5449c52b701a8ef88f10199573548d3e4602356a2bff), [`c90864241b`](https://explorer.cardano.org/tx/c90864241b991361801576129cf27e29da683fcd16181484fe924deeee0f0fa4), [`a4cfd60849`](https://explorer.cardano.org/tx/a4cfd60849b6c60549ecce94e65d905297f711c86f80da839de3fac32d9413fb), [`94c67f180b`](https://explorer.cardano.org/tx/94c67f180bd69390f884091f34ba05aeb64035e734ba5578d893629b57e57c65), [`9b126c55b5`](https://explorer.cardano.org/tx/9b126c55b579a315db59b69c613f03afcb6cfc3be08d93362d7d7acb48447784), [`b93405a7e3`](https://explorer.cardano.org/tx/b93405a7e34748dfa3380002aa567398603a9912999e78ec132e66d828a0db90), [`a94a92fcdb`](https://explorer.cardano.org/tx/a94a92fcdb35b153143cbddb8b5f2fb0f07267ef2936d7e3524c4a6d9fd2ebdc), [`10f2683120`](https://explorer.cardano.org/tx/10f2683120c34b99d7edfae40307f6db014106105d7e16d8a6d1d99fa4846f87), [`cddef6e096`](https://explorer.cardano.org/tx/cddef6e096bd8fb53b40074070d67a6bd130c55a7a8fcc616288332ee590638f), [`bf85f1075e`](https://explorer.cardano.org/tx/bf85f1075e8b76b5d240de0646be731964474fb762f33fdf547b98e5f7246fe3), [`f828c9395b`](https://explorer.cardano.org/tx/f828c9395b356a6b552d8640e5b5f42c0423e2c7bf94ec68dcd4eacb6be64c18), [`76a921b943`](https://explorer.cardano.org/tx/76a921b943520e01124464c948cd99ca87423a4d1884be636f9a3b500e8cf302)
 
 ---
 
@@ -299,10 +301,10 @@ Disbursing funds into 20 separate swaps, each of 10k ADA for at least 7k USDM.
 | ID             | [`90f2895219e1b39811ad23aa04beacc74a559cad488cf5b55ec559214422686b`][]   |
 | :------------- | -----------------------------------------------------------------------: |
 | Type           | N/A                                                                      |
-| Delta amount   | - ₳1.28, +73.51 USDM                                                     |
+| Delta amount   | + ₳2, +73.509301 USDM                                                    |
 | Agreement?     | N/A                                                                      |
 
-Canary Swap order execution
+Canary Swap order execution. The 2 ADA are the minimum-UTxO deposit sent with the order and returned with its result.
 
 ---
 
@@ -402,4 +404,4 @@ Publishing the initial registry datum identifying the treasury script. This is n
 [`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`]: https://explorer.cardano.org/tx/4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f
 [agreement_plutus_virtual_machine]: https://ipfs.io/ipfs/bafybeigqfdrxwc4msfct5xnlswwvp4voxq27z7wt57pbwpbovih45pacyi
 [AmaruDoctor_2025_09_12]: https://ipfs.io/ipfs/QmQyaSb1hfyzEgSkNuDeNudiXn8uMSMbgTNUMkWEc4eMVc
-[con74_phase2_validations]: https://ipfs.io/ipfs/QmNxBJhHhZd74xXjhu125gNoSh9SmaareNo8AEtgrYJo66
+[agreement_phase2_validations]: https://ipfs.io/ipfs/bafybeigeby6fdnlbgsp2gpn3p55hruadpin7lzmisglldrv42augune54i

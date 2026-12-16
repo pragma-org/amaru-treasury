@@ -79,6 +79,16 @@ Securing another 25k USDM to have the value of the budget (50k$) on stablecoins 
 ---
 
 
+| ID           | [`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`][] |
+| :----------- | ---------------------------------------------------------------------: |
+| Type         |                                                                    N/A |
+| Delta amount |                                       +1 marketing@amaru, +1.30593 ADA |
+| Agreement?   |                                                                    N/A |
+
+Minting a sub-handle NFT to facilitate tracking of the marketing treasury by external parties.
+
+---
+
 | ID           | [`4502637f0ad3ff5ea948027270cb9e09b7bb9768bc3d26adc81918499229a902`][] |
 | :----------- | ---------------------------------------------------------------------: |
 | Type         |                                                                    N/A |
@@ -166,4 +176,4 @@ Publishing the initial registry datum identifying the treasury script. This is n
 [`bd215c2bf7e0577d1459c1d8da7c85aafbfa8d8b7293669cfabfa5563218972d`]: https://explorer.cardano.org/tx/bd215c2bf7e0577d1459c1d8da7c85aafbfa8d8b7293669cfabfa5563218972d
 [`89a3f90c728486b2c4dee46ef5efec95520f5ef8a140dbbe8e550ffca9448edf`]: https://explorer.cardano.org/tx/89a3f90c728486b2c4dee46ef5efec95520f5ef8a140dbbe8e550ffca9448edf
 [`80ac843c71d5c4933877ab671bf377b34bc90abfc4df8287a3e92af806152c48`]: https://explorer.cardano.org/tx/80ac843c71d5c4933877ab671bf377b34bc90abfc4df8287a3e92af806152c48
-
+[`4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f`]: https://explorer.cardano.org/tx/4619d0e401e15dcd2a5afa03e8bf5b73a8ff600b1ef41c71c819f82ad7d1be5f
